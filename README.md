@@ -3,8 +3,7 @@
   
 <img src="https://i.pinimg.com/1200x/98/c1/46/98c1461a81646bc33c1652bae96b8cc0.jpg" width="800" height="450">
 
-[MLP:FIM : Season 7 Episode 13: "The Perfect Pear"](#mlpfim--season-7-episode-13-the-perfect-pear)
----
+## [MLP:FIM : Season 7 Episode 13: "The Perfect Pear"](#mlpfim--season-7-episode-13-the-perfect-pear)
 
 <div align="left">
   
