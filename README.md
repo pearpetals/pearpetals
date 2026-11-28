@@ -4,7 +4,7 @@
 <img src="https://i.pinimg.com/1200x/98/c1/46/98c1461a81646bc33c1652bae96b8cc0.jpg" width="800" height="450">
 
 <h2>
-  <a href="https://fim.heartshine.gay/?s=1&amp;e=1&amp;res=480&amp;lo=0">
+  <a href="https://fim.heartshine.gay/?s=7&amp;e=13&amp;res=480&amp;lo=0">
     MLP:FIM : Season 7 Episode 13: "The Perfect Pear"
   </a>
 </h2>
