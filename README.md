@@ -29,7 +29,7 @@
 ### CHECKLIST !!
 
 - [x] Watch Entire MLP:FIM series
-- [ ] Watch Entire MLP:EQG Movies & Specials
+- [x] Watch Entire MLP:EQG Movies & Specials
 - [ ] Watch MLP G4 and MLP:EQG again in chronological order
 
 ---
